@@ -1,13 +1,13 @@
 # Hola, soy Izan Álvarez 👋
 
-**Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)** enfocado en el desarrollo web y la construcción de soluciones claras, accesibles y mantenibles.
+**Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)** enfocado en el desarrollo web, IA y la construcción de soluciones claras, accesibles y mantenibles.
 
 ## Sobre mí
 
 - Desarrollo interfaces con HTML, CSS y JavaScript.
 - Trabajo con bases de datos y fundamentos de backend.
 - Construyo mi perfil técnico mediante prácticas, proyectos académicos y proyectos personales.
-- Me interesa seguir aprendiendo buenas prácticas de diseño, arquitectura y desarrollo de software.
+- Me interesa seguir aprendiendo buenas prácticas de diseño, arquitectura, desarrollo de software e IA.
 
 ## Tecnologías
 
